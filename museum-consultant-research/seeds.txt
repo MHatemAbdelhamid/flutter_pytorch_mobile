@@ -1,0 +1,41 @@
+# Seed search queries for discover.py
+# One query per line. Comments start with #.
+# These cover: direct directories, LinkedIn via DDG, conference speaker pages,
+# project announcements, and association member lists.
+
+# --- Direct directory listings ---
+"museum consultant" site:aam-us.org
+"find a pro" museum consultant site:aam-us.org
+"museum consultant" site:aaslh.org
+museum consulting firm site:aamg-us.org
+
+# --- LinkedIn profiles (via DuckDuckGo) ---
+site:linkedin.com/in "museum consultant" "United States"
+site:linkedin.com/in "museum strategy" consultant
+site:linkedin.com/in "visitor experience" museum consultant
+site:linkedin.com/in "museum technology" consultant
+site:linkedin.com/in "interpretive planner" museum
+site:linkedin.com/in "audience engagement" museum consultant
+
+# --- Conference speakers (most signal-rich) ---
+"AAM annual meeting" speaker museum consultant
+"Museum Computer Network" MCN speaker consultant
+"AASLH annual" speaker consultant
+"MuseumNext" speaker consultant United States
+
+# --- Specialty firms ---
+"museum strategy" consulting firm United States
+"interpretive planning" firm museum
+"visitor experience" consultant museum United States
+"docent program" consultant museum
+"audio tour" consultant museum
+"digital interpretation" museum consultant
+
+# --- Project announcements (named clients = good signal) ---
+"engaged" OR "selected" "museum" consultant United States 2024
+"announces partnership" museum consulting
+"new exhibit" consultant museum 2024 OR 2025
+
+# --- Press / case studies ---
+"case study" museum consultant visitor experience
+"client" museum consultant digital
